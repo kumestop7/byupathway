@@ -1,0 +1,121 @@
+/* ---------- Color scheme and fonts ---------- */
+:root {
+  --primary-color: #0b6e8f;   /* river blue: headings, links */
+  --secondary-color: #f2a541; /* sunset orange */
+  --accent1-color: #1d3b4a;   /* deep navy: body text, h1 background */
+  --accent2-color: #e8f4f8;   /* pale blue: footer background */
+  --heading-font: Georgia, "Times New Roman", serif;
+  --body-font: "Trebuchet MS", Verdana, sans-serif;
+}
+
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- Page basics ---------- */
+body {
+  font-family: var(--body-font);
+  color: var(--accent1-color);
+}
+
+header, main, footer {
+  width: 840px;
+  margin: 0 auto;
+}
+
+h1, h2 {
+  font-family: var(--heading-font);
+  color: var(--primary-color);
+}
+
+nav, p, section, article {
+  margin: 16px;
+  padding: 8px;
+}
+
+/* ---------- Header ---------- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header img {
+  width: 120px;
+  height: auto;
+}
+
+header nav a {
+  margin: 0 8px;
+  font-weight: bold;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Hero with overlays ---------- */
+.hero {
+  position: relative;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+h1 {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  padding: 16px;
+  text-align: center;
+  opacity: 0.7;
+  background-color: var(--accent1-color);
+  color: #fff;
+}
+
+.hero article {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+.hero article img {
+  float: right;
+  width: 125px;
+  margin-left: 16px;
+  border: 3px solid var(--secondary-color);
+  border-radius: 8px;
+}
+
+/* ---------- Sections ---------- */
+section h2 {
+  margin-bottom: 8px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--accent2-color);
+}
+
+.socialmedia a {
+  text-decoration: none;
+}
+
+.socialmedia img {
+  width: 32px;
+  height: 32px;
+  margin: 0 4px;
+}

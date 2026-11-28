@@ -1,0 +1,21 @@
+{
+  "env": {
+    "ANTHROPIC_API_KEY": "freellmapi-70b244459b2aa7aae3da07488dd9d626f192582aac6e9482",
+    "ANTHROPIC_AUTH_TOKEN": "freellmapi-70b244459b2aa7aae3da07488dd9d626f192582aac6e9482",
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:31415",
+    "ANTHROPIC_MODEL": "auto",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "auto",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "auto",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "auto",
+    "CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY": "1",
+    "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "1048576",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE": "0"
+  },
+  "permissions": {
+    "allow": [],
+    "deny": []
+  },
+  "model": "opus",
+  "theme": "dark"
+}
